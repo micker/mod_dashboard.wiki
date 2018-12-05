@@ -19,9 +19,9 @@ Admin module for joomla! (joomla j3 only)
 * manage access
 
 ## Custom Action button link generation
-* "Add Article button" (unlimited button to create a content with specific option)
-* "Categorie button" (unlimited button to list articles with specific category filter)
-* "Edit article button (you can add 10 button to edit item directly)
+* "Add Article button" (unlimited buttons to create a content with specific option)
+* "Categorie button" (unlimited buttons to list articles with specific category filter)
+* "Edit article button (ulimited buttons to edit item directly)
 
 ## Block list of content :
 * Feature list
