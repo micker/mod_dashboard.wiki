@@ -21,17 +21,17 @@ Admin module for joomla! (joomla j3 only)
 * "Edit article button (you can add 10 button to edit item directly)
 
 ## Block list of content :
-* pending list
-* revised list
-* draft list
-* in progress list
-* user item list
+* Feature list
+* Published list
+* Unpublished list
+* Archived list
+* Trashed list
 
 ## Custom Block list of content :
-* You can create 10 blocks of content list with filtering category
-* You can load flexicontent field in table display
+* You can create unlimied blocks of content list with filtering category + language
+* TODO 'display joomla custom field'
 
 ## Free buttons :
-* 10 free buttons with custom url
-* bootstrap icons selector
+* Unlimied free buttons with custom url and free title (Joomla string translation compatibility)
+* TODO 'bootstrap icons selector'
 
