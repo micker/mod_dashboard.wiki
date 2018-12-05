@@ -25,7 +25,9 @@ you can fixe height of block => that display list of articles with scrolling
 
 ### Custom block :
 With this you can create your block of item with specific category
-TODO'You can add field display, just put name separate by coma 
+
+##TODO
+'You can add field display, just put name separate by coma 
 ex : namefield,namefield2'
 
 ![](http://com3elles.com/images/flexi-admin/flexiadmin-field.png)
