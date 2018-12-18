@@ -1,6 +1,6 @@
 In this tab you can set displayed button in Create tab
 
-image
+![](https://com3elles.com/images/joomadmin/tab-manage.png)
 
 1. Link to articles list
 2. Link to categorys list
