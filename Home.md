@@ -3,7 +3,7 @@
 Admin module for joomla! (joomla j3 only)
 
 ![](https://com3elles.com/images/joomadmin/home1.png)
-![](https://com3elles.com/images/joomadmin/home1.png)
+![](https://com3elles.com/images/joomadmin/home2.png)
 ![](https://com3elles.com/images/joomadmin/sidebar-disp.png)
 `Think to publish it in cpanel position after installation for button dashboard type.`
 
