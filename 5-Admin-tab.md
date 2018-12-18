@@ -1,6 +1,6 @@
 Here you can set direct access for admin actions
 
-image
+![](https://com3elles.com/images/joomadmin/tab-admin.png)
 
 1. Link to privacy component
 2. Link to logs
