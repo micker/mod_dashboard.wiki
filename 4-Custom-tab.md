@@ -35,3 +35,7 @@ Here you can add a button for edit an item directly, link edit home, edit privac
 2. Set id of article
 3. Choose your icon ### Need to save afyer add value, see more information 
 4. You can add a HR to create a separator line and have a more cleaner administration
+
+> Have a limitation about iconpicker and joomla subform, after add a value icon picker can't works you need to save module at first
+
+image
