@@ -21,6 +21,9 @@ image
 
 All blocks use Flexbox display you can easly create you own display with it like
 `30 30 40`
+
 `100`
+
 `45 45`
+
 etc
