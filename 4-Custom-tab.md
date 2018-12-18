@@ -1,6 +1,6 @@
 In this part you can create your own set of action
 
-![](https://com3elles.com/images/joomadmin/home1.png)
+![](https://com3elles.com/images/joomadmin/custom-tab-gen.png)
 
 1. Choose name of tab (Language string accepted)
 2. Add button to create an article
