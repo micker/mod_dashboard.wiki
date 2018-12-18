@@ -10,4 +10,4 @@ The free tab is for create direct link to all other actions, directly for all co
 
 > Have a limitation about iconpicker and joomla subform, after add a value icon picker can't works you need to save module at first
 
-![](https://com3elles.com/images/joomadmin/custom-add-note)
+![](https://com3elles.com/images/joomadmin/custom-add-note.png)
