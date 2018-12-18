@@ -1,7 +1,9 @@
 # Welcome to the Joomla! admin module wiki!
 
 Admin module for joomla! (joomla j3 only)
-![](http://com3elles.com/images/flexi-admin/flexi-admin.png)
+![](http://com3elles.com/images/jooadmin/home1.png)
+![](http://com3elles.com/images/jooadmin/home1.png)
+![](http://com3elles.com/images/jooadmin/sidebar-disp.png)
 `Think to publish it in cpanel position after installation for button dashboard type.`
 
 `You can duplicate it and use it in vertical list of action, publish it in icon position and select sidebar output. No item list block in this case`
