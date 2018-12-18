@@ -1,8 +1,8 @@
 You can use this module in icon position
 
-image
+![](https://com3elles.com/images/joomadmin/sidbar-position.png)
 
-image
+![](https://com3elles.com/images/joomadmin/sidbar-tmp.png)
 
 1. Set icon position
 2. Set sidebar template for output
