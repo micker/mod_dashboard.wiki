@@ -1,6 +1,6 @@
 Here you can set all articles list
 
-image
+![](https://com3elles.com/images/joomadmin/classic-bloc.png)
 
 ## Classic block
 1. Number of article peer block
@@ -8,7 +8,7 @@ image
 3. Width of each block
 4. Height of block
 
-image
+![](https://com3elles.com/images/joomadmin/custom-block.png)
 
 ## Custom block
 1. Name of block
