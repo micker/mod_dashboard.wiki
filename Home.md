@@ -3,13 +3,15 @@
 Admin module for joomla! (joomla j3 only)
 ![](http://com3elles.com/images/flexi-admin/flexi-admin.png)
 `Think to publish it in cpanel position after installation for button dashboard type.`
-`You can duplicate it and use it in vertical list of action, publish it in iconl position. No item list block in this case`
+`You can duplicate it and use it in vertical list of action, publish it in icon position and select sidebar output. No item list block in this case`
 
 ## Display quick icons system (backup, update, privacy request, jce media manager ...)
 
+## Display a welcom text
+
 ## Action button to view management by tabs :
 * manage item
-* manage categorie
+* manage category
 * manage field
 * manage tags
 * manage file
@@ -17,11 +19,12 @@ Admin module for joomla! (joomla j3 only)
 * manage user
 * manage group
 * manage access
+* manage icon and size
 
 ## Custom Action button link generation
 * "Add Article button" (unlimited buttons to create a content with specific option)
 * "Categorie button" (unlimited buttons to list articles with specific category filter)
-* "Edit article button (ulimited buttons to edit item directly)
+* "Edit article button (unlimited buttons to edit item directly)
 
 ## Block list of content :
 * Feature list
@@ -29,12 +32,12 @@ Admin module for joomla! (joomla j3 only)
 * Unpublished list
 * Archived list
 * Trashed list
+* Action log list
 
 ## Custom Block list of content :
-* You can create unlimied blocks of content list with filtering category + language
+* You can create unlimited blocks of content list with filtering category + language
 * TODO 'display joomla custom field'
 
 ## Free buttons :
 * Unlimied free buttons with custom url and free title (Joomla string translation compatibility)
-* TODO 'bootstrap icons selector'
 
