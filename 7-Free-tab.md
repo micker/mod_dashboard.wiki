@@ -1,6 +1,6 @@
 The free tab is for create direct link to all other actions, directly for all components modules, plugins ..
 
-image
+![](https://com3elles.com/images/joomadmin/tab-free.png)
 
 1. Set name of tab (Joomla! language string allowed)
 2. Name of button
@@ -10,4 +10,4 @@ image
 
 > Have a limitation about iconpicker and joomla subform, after add a value icon picker can't works you need to save module at first
 
-image
+![](https://com3elles.com/images/joomadmin/custom-add-note)
