@@ -3,6 +3,7 @@
 Admin module for joomla! (joomla j3 only)
 ![](http://com3elles.com/images/flexi-admin/flexi-admin.png)
 `Think to publish it in cpanel position after installation for button dashboard type.`
+
 `You can duplicate it and use it in vertical list of action, publish it in icon position and select sidebar output. No item list block in this case`
 
 ## Display quick icons system (backup, update, privacy request, jce media manager ...)
