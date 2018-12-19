@@ -1,6 +1,6 @@
 # Welcome to the Joomla! admin module wiki!
 
-![](https://com3elles.com/images/joomadmin/banner.png)
+![](https://com3elles.com/images/joomadmin/JAD-bandeau.jpg)
 
 Admin module for joomla! (joomla j3 only)
 
@@ -48,3 +48,4 @@ Admin module for joomla! (joomla j3 only)
 ## Free buttons :
 * Unlimied free buttons with custom url and free title (Joomla string translation compatibility)
 
+![](https://com3elles.com/images/joomadmin/JAD-logo.png)
