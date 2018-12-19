@@ -46,6 +46,6 @@ Admin module for joomla! (joomla j3 only)
 * TODO 'display joomla custom field'
 
 ## Free buttons :
-* Unlimied free buttons with custom url and free title (Joomla string translation compatibility)
+* Unlimited free buttons with custom url and free title (Joomla string translation compatibility)
 
 ![](https://com3elles.com/images/joomadmin/JAD-logo.png)
