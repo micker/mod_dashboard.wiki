@@ -1,5 +1,7 @@
 # Welcome to the Joomla! admin module wiki!
 
+![](https://com3elles.com/images/joomadmin/banner.png)
+
 Admin module for joomla! (joomla j3 only)
 
 ![](https://com3elles.com/images/joomadmin/home1.png)
