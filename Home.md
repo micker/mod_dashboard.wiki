@@ -1,4 +1,4 @@
-# Welcome to the Joomla! admin module wiki!
+# Welcome to the Dashboard admin module for Joomla! wiki!
 
 ![](https://com3elles.com/images/joomadmin/JAD-bandeau.jpg)
 
