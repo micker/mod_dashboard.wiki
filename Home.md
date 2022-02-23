@@ -2,7 +2,7 @@
 
 ![](https://com3elles.com/images/joomadmin/JAD-bandeau.jpg)
 
-Admin module for joomla! (joomla j3 only)
+Admin module for joomla! joomla j3 for master and joomla 4 for v2 branch
 
 ![](https://com3elles.com/images/joomadmin/home1.png)
 ![](https://com3elles.com/images/joomadmin/home2.png)
@@ -27,6 +27,7 @@ Admin module for joomla! (joomla j3 only)
 * manage group
 * manage access
 * manage icon and size
+* add matomo dashboard
 
 ## Custom Action button link generation
 * "Add Article button" (unlimited buttons to create a content with specific option)
