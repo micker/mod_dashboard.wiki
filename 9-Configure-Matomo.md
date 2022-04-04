@@ -5,6 +5,7 @@ you can know load a matomo dashboard
 configure matotmo to remove redirection on loading user
 
 in dashboard module add site id and url
+![image](https://user-images.githubusercontent.com/2539440/161500826-1d823937-6aa7-4860-afbf-ae27682ce8da.png)
 
 
 
